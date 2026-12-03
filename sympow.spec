@@ -2,10 +2,10 @@
 
 Name:           sympow
 Version:        1.019
-Release:        4%{?dist}
+Release:        5%{?dist}
 Summary:        Special Values of Symmetric Power Elliptic Curve L-Functions
 License:        BSD
-URL:            https://www.maths.bris.ac.uk/~mamjw/
+URL:            https://gitlab.com/rezozer/forks/sympow
 Source0:        http://www.maths.bris.ac.uk/~mamjw/sympow.tar.bz2
 Source1:        sympow-README.Fedora
 Patch0:         sympow-1.019-datafiles.patch

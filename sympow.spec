@@ -21,7 +21,7 @@ elliptic curve L-functions.
 %prep
 %setup -q -n SYMPOW-%{version}
 cp -p %{SOURCE1} README.Fedora
-%patch0 -p1
+%patch 0 -p1
 
 sed \
     -e 's|"new_data"|"%{sympowdir}/new_data"|' \
